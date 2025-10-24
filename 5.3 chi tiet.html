@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style2.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+<body>
+
+    <div class="container">
+        <header class="hh-header">
+            <h1 class="hh-company">FIT-HCMUE Shop</h1>
+            <h5 class="hh-slogan">Bring knowledge to everyone</h5>
+            <img src="images/smiling-business-people-arms-crossed-their-office-modern-31799890.webp" alt="Header Object" class="hh-logo">
+        </header>
+
+        <nav class="row navbar navbar-expand-lg bg-light">
+            <div class="container-fluid">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item"><a class="nav-link" href="#">Trang chủ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Giới thiệu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Sản phẩm</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Liên hệ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Hỏi đáp</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Tài khoản</a></li>
+                </ul>
+
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                </form>
+                <form class="d-flex mx-2" role="search">
+                    <button class="btn" type="submit">English</button>
+                    <button class="btn mx-2" type="submit">Tiếng Việt</button>
+                </form>
+                
+            </div>
+        </div>
+        </nav>
+        
+        <div class="row d-flex justify-content-between">
+            <div class="col-lg-8">
+                <div class="product-detail-container">
+                    <div class="row">
+                        <div class="col-md-5">
+                            <img src="images/iphone14.jpg" class="product-image">
+                        </div>
+                        <div class="col-md-7">
+                            <p class="text-muted mb-2">Điện Thoại</p>
+                            <h2 class="product-title">iPhone 14 Pro MAX - 256GB</h2>
+                            <div class="product-price">29,999,000 đ</div>
+
+                            <div class="action-buttons">
+                                <input type="number" class="quantity-input" id="quantity" value="1" min="1">
+                                <button class="btn-add-cart">Thêm vào giỏ</button>
+                                <button class="btn-buy-now">Mua ngay</button>
+                            </div>
+
+                            <div class="product-special">
+                                <h5>Thông tin sản phẩm</h5>
+                                <ul>
+                                    <li>Màn hình: 6.7 inches, 2796 x 1290 pixel</li>
+                                    <li>Hệ điều hành: iOS 16</li>
+                                    <li>Công nghệ màn hình: Super Retina XDR OLED</li>
+                                    <li>Camera chính: 48 MP, f/1.8, OIS</li>
+                                    <li>Camera góc siêu rộng: 12 MP, f/2.2, PDAF</li>
+                                    <li>Camera tele: 12 MP, f/2.8, PDAF, OIS, 3x optical zoom</li>
+                                    <li>RAM: 6GB, 256GB</li>
+                                    <li>Thẻ SIM: 2 SIM (nano-SIM và eSIM)</li>
+                                    <li>Tính năng màn hình: 120Hz, Always-On display, HDR, True Tone, Haptic Touch</li>
+                                    <li>Pin: 4.323 mAh</li>
+                                </ul>
+                            </div>
+
+                            <div class="social-share">
+                                <h6>Chia sẻ sản phẩm</h6>
+                                <div class="social-icons">
+                                    <a href="#"><i class="bi bi-facebook"></i></a>
+                                    <a href="#"><i class="bi bi-twitter"></i></a>
+                                    <a href="#"><i class="bi bi-instagram"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3">
+
+                <div class="card hh-cart">
+                    <div class="card-header">
+                        <strong>Giỏ hàng</strong>
+                    </div>
+                    <div class="card-body row">
+                        <img class="col-md-5" src="images/shoppingcart.gif">
+                        <ul class="col-md-7">
+                            <li>10 sp</li>
+                            <li>5,000,000 đ</li>
+                            <li><a href="">Giỏ hàng</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="card hh-card">
+                    <div class="card-header">
+                        <i class="fab fa-apple"></i>
+                        <strong>Tìm kiếm</strong>
+                    </div>
+                    <div class="card-body">
+                        <form>
+                            <input placeholder="Keywords" class="form-control">
+                        </form>
+                    </div>
+                </div>
+
+
+                <div class="card hh-card">
+                    <div class="card-header">
+                        <i class="fas fa-list"></i>
+                        <strong>Chủng loại</strong>
+                    </div>
+                    <div class="list-group">
+                        <a href="#" class="list-group-item">
+                            Điện thoại
+                            <span class="badge badge-primary badge-pill">55</span>
+                        </a>
+                        <a href="#" class="list-group-item">Laptop</a>
+                        <a href="#" class="list-group-item">Tablet</a>
+                        <a href="#" class="list-group-item">Điều hòa</a>
+                        <a href="#" class="list-group-item">Tivi</a>
+                        <a href="#" class="list-group-item">Tủ lạnh</a>
+                        <a href="#" class="list-group-item">Điện gia dụng</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <footer class="row card">
+            <div class="card-body text-center">
+                FIT-HCMUE &copy; 2023
+            </div>
+        </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

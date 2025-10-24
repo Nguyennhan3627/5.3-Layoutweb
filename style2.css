@@ -1,0 +1,167 @@
+.hh-header{
+    position: relative;
+    height: 170px;
+}
+
+.hh-logo{
+    position: absolute;
+    right: 0px;
+    width: 300px;
+}
+
+.hh-company{
+    font-family: Impact;   
+    font-size: 35px;
+    text-shadow: 0 0 2px black;
+    position: absolute;
+    top: 45px;
+    padding-bottom: 2px;
+    border-bottom: 1px dotted gray;
+}
+
+.hh-slogan{
+    position: absolute;
+    top: 100px;
+}
+
+.hh-sheet{
+    box-shadow: 0 0 5px lightgray;
+    border-radius: 10px;
+    padding: 5px;
+    position: relative;
+    top: -10px;
+    margin-top: 20px;
+}
+
+.hh-body{
+    padding: 5px;
+}
+
+.hh-cart ul{
+    padding: 0px;
+    margin: 0px;
+    list-style: none;
+    font-size: smaller;
+}
+
+.hh-cart img{
+    height: 60px;
+    width: 80px;
+}
+
+.hh-card{
+    margin: 7px 0;
+}
+
+.hh-product{
+    text-align: center;
+    padding: 5px 2px;
+    display: inline-block;
+}
+
+.hh-product .card-body img{
+    height: 150px;
+    max-width: 95%;
+}
+
+.product-detail-container {
+    background: white;
+    padding: 30px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+.product-image {
+    width: 100%;
+    height: 300px;
+    border: 1px solid #ddd;
+    padding: 20px;
+    background-color: #fafafa;
+    border-radius: 5px;
+}
+
+.product-title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.product-price {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.quantity-input {
+    width: 60px;
+    height: 50px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.btn-add-cart, .btn-buy-now {
+    padding: 10px 20px;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-add-cart, .btn-buy-now {
+    background-color: #333;
+    color: white;
+}
+
+.product-special {
+    margin-top: 20px;
+}
+
+.product-special h5 {
+    font-weight: bold;
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.product-special ul {
+    list-style: none;
+    padding: 0;
+}
+
+.product-special li {
+    padding: 2px 0;
+    font-size: 14px;
+}
+
+.social-share {
+    margin-top: 20px;
+}
+
+.social-share h6 {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icons a {
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: #333;
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
